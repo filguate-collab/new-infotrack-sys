@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>InfoTrack</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles-infotrack.css">
+  <script src="https://kit.fontawesome.com/c65ec1437d.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+  <div class="container">
+    <div class="top">
+      <img src="/images/logo.png" class="logo">
+      <h1>Dashboard</h1>
+      <ul class="top-menu">
+
+
+        <li class="menu-option"><a href="billing.html" target="_blank">Billing</a></li>
+        <li class="menu-option"><a href="page-plans.html" target="_blank">Plan</a></li>
+
+        <li class="menu-option"><a href="kb.html" target="_blank">Knowledge Base</a></li>
+        <li class="menu-option"><a href="ticket.html" target="_blank">Complaints</a></li>
+        <li class="menu-option"><a href="index.html">Close</a></li>
+      </ul>
+    </div>
+    <div class="main-body">
+
+
+
+    </div>
+
+
+    <div class="notas">
+      <div class="todas-notas">
+        <div class="nota">
+          <h2>Type</h2>
+          <ul id="notes-type"></ul>
+        </div>
+        <div class="nota">
+          <h2>Date / Timestamp</h2>
+          <ul id="notes-date"></ul>
+        </div>
+        <div class="nota">
+          <h2>Channel</h2>
+          <ul id="notes-channel"></ul>
+        </div>
+        <div class="nota">
+          <h2>Category / Subcategory</h2>
+          <ul id="notes-category"></ul>
+        </div>
+        <div class="nota">
+          <h2>Memo</h2>
+          <ul id="notes-memo"></ul>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+  </div>
+  <!-- Pop-up Reconnect   style="display:none;" -->
+  <div id="multiuse-popup" class="popup initial">
+
+  </div>
+
+
+
+  <!-- Div flotante -->
+  <div class="floating-memo" id="floating-memo">
+    <i class="fas fa-sticky-note"></i>
+  </div>
+
+  <!-- Modal para escribir memo -->
+  <div class="memo-modal" id="memo-modal">
+    <h3>Write a Memo</h3>
+
+    <!-- Mensaje -->
+    <textarea id="memo-text" placeholder="Type your note here..."></textarea>
+
+    <!-- Type -->
+    <div class="pairs">
+      <label for="memo-type">Type</label>
+      <select id="memo-type">
+        <option value="">Select type</option>
+        <option value="Billing">Billing</option>
+        <option value="Access">Access</option>
+        <option value="Query">Query</option>
+        <option value="Complaint">Complaint</option>
+      </select>
+    </div>
+
+    <!-- Channel -->
+    <div class="pairs">
+      <label for="memo-channel">Channel</label>
+      <select id="memo-channel">
+        <option value="">Select channel</option>
+        <option value="Phone">Phone</option>
+
+      </select>
+    </div>
+
+    <!-- Category / Subcategory -->
+    <div class="pairs">
+      <label for="memo-category">Category / Subcategory</label>
+      <select id="memo-category">
+        <option value="">Select category</option>
+
+        <option value="CSMR → FootPrint">CSMR → FootPrint</option>
+        <option value="General Inquiry → Balance">General Inquiry → Balance</option>
+        <option value="Account Update → Upgrade Plan">Account Update → Upgrade Plan</option>
+        <option value="Technical → Login Issue">Technical → Login Issue</option>
+        <option value="General Inquiry → Payment Status">General Inquiry → Payment Status</option>
+        <option value="Technical → System Error">Technical → System Error</option>
+      </select>
+    </div>
+
+    <!-- Botones -->
+    <div class="modal-buttons">
+      <button class="save-btn" id="save-memo">Save & Close</button>
+      <button class="cancel-btn" id="cancel-memo">Cancel</button>
+    </div>
+  </div>
+
+
+  <!-- Popup Memo Saved -->
+  <div class="memo-popup" id="memo-popup">Memo Saved!</div>
+
+
+
+
+  <script src="/js/script-infotrack.js" type="module"></script>
+</body>
+
+</html>

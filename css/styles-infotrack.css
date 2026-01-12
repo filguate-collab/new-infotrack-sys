@@ -1,0 +1,734 @@
+* {
+  box-sizing: border-box;
+}
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    height: 100%
+
+}
+
+.initial{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(27, 114, 191, .9);
+    position:absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    color:white;
+    padding: 20px;            /* para que tenga espacio interno */
+    border-radius: 8px;       /* opcional, bordes redondeados */
+    text-align: center; 
+    display:none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+    
+}
+
+.show-initial {
+    display:block;
+    opacity: 1;
+     transform: translate(-50%, -50%) scale(1);
+}
+
+.container{
+    margin: 0;
+    display: flex;
+    height: 120vh;
+    width: 100%;
+    object-fit: auto;
+    background-size: cover;
+    flex-direction: column;
+    background-image: url(/images/clouds.jpg);
+    
+    /* this is the top nav */
+}
+.top {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    height: 51px;
+    width: 100%;
+    background-color: rgba(68, 113, 255, 0.1);
+    object-position: center;
+    padding: 2em;
+    box-shadow: 2px 2px 4px 3px rgba(110, 110, 110, 0.2);
+    box-sizing: border-box;
+    
+}
+
+.logo {
+    height: auto;
+    width: 15%;
+    object-fit: cover;
+}
+
+h1 {
+    width: 40%;
+    margin: 0;
+    text-align: center;
+    font-size: 1.5rem;
+    object-fit: cover;
+    color: black;
+    font-family: roboto;
+    text-shadow: 2px 2px 4px rgba(110, 110, 110, 1);
+}
+.top-menu {
+    font-family: roboto;
+    list-style: none;
+    height: 55px;
+    box-sizing: border-box;
+    margin: 0 ;
+    padding: 0;
+    display: flex;
+    width: 45%;
+    flex-direction:row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 0;
+    background-color: rgba(27, 114, 191, 1);
+    border-radius: 10px;
+    box-shadow: 2px 2px 4px 3px rgba(110, 110, 110, 0.5);
+    overflow: hidden; /* importante */
+    
+}
+
+.menu-option {
+    flex:1;
+    height: 100%;
+    display: flex;
+}
+.menu-option a {
+    flex:1;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none; 
+    color: white;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.menu-option a:hover {
+    background-color: rgba(20, 90, 160, 1); /* azul más oscuro */
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+/* this is the body with cust info */
+
+.main-body {
+    padding: 2em;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;    
+    
+    margin: 0;
+    /*background-color: rgba(68, 113, 255, 0.1);*/
+    /*box-shadow: 2px 2px 4px 3px rgba(110, 110, 110, 0.2);*/
+    height: auto;
+    box-sizing: border-box;
+    position: relative; /* necesario para pseudo-elementos */
+}
+
+.one {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    
+    height: auto;
+    width: auto;
+    
+    background-color: rgba(240, 245, 250, 1);
+    padding: 25px 25px 25px 25px ;
+    
+    position: relative; /* para pseudo */
+    
+}
+
+
+.main-body > div:first-child {
+    border-radius: 10px 0 0 10px; /* primera columna, esquinas izquierda */
+    
+}
+
+.main-body > div:last-child {
+    border-radius: 0 10px 10px 0; /* última columna, esquinas derecha */
+    
+}
+
+/* Línea divisoria entre bloques */
+.one:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 10%;              /* distancia del top */
+    bottom: 10%;           /* distancia del bottom */
+    right: 0;              /* borde derecho del bloque */
+    width: 1px;            /* grosor de la línea */
+    background-color: rgba(0, 0, 0, 0.2); /* gris tenue con transparencia */
+}
+
+.one {
+    font-family: roboto;
+    color: #333;
+}
+
+/* Subtítulo */
+.one h2 {
+    margin: 0 0 5px 0; /* pequeño espacio debajo del h2 */
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #1a1a1a;
+}
+
+/* Pareja: h3 + p */
+.one h3 {
+    margin: 0 0 1px 0; /* pegado al p */
+    font-size: 1rem;
+    font-weight: 800;
+    color: #1a1a1a;
+}
+
+.one p {
+    margin: 0 0 10px 0; /* separa parejas entre sí */
+    font-size: 0.95rem;
+    line-height: 1.4rem;
+    color: 700;
+}
+
+#pay, .new {
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    font-family: Roboto, sans-serif;
+    background-color: rgba(27, 114, 191, 1); /* azul claro */
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px 1px rgba(110, 110, 110, 0.5);
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    padding: 10px 60px;
+    border: none;
+    margin: 8px 0; /* separa verticalmente los botones */
+}
+
+/* Hover azul */
+#pay:hover, #new:hover {
+    background-color: rgba(20, 90, 160, 1); /* azul oscuro */
+    transform: scale(1.05);
+}
+
+.new {
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    font-family: Roboto, sans-serif;
+    background-color: rgba(27, 114, 191, 1); /* azul claro */
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px 1px rgba(110, 110, 110, 0.5);
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    padding: 10px 60px;
+    border: none;
+    margin: 8px 0; /* separa verticalmente los botones */
+}
+
+/* Hover azul */
+.new:hover {
+    background-color: rgba(20, 90, 160, 1); /* azul oscuro */
+    transform: scale(1.05);
+}
+
+
+/* Estilo base para reconnect (verde) */
+#reconnect {
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    font-family: Roboto, sans-serif;
+    background-color: rgba(76, 175, 80, 1); /* verde claro */
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px 1px rgba(110, 110, 110, 0.5);
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    padding: 10px 60px;
+    border: none;
+    margin: 8px 0; /* separación */
+}
+
+/* Hover verde */
+#reconnect:hover {
+    background-color: rgba(56, 142, 60, 1); /* verde oscuro */
+    transform: scale(1.05);
+}
+
+.red-class {
+    color: red;
+    font-weight: 1000;
+    text-decoration: underline;
+}
+
+.green {
+    color: green;
+    font-weight: 1000;
+    
+}
+
+/* this is the notes section */
+
+.notas {
+    
+    padding: 0 2em;
+    margin: 0;
+    min-height: 350px;
+}
+
+
+
+.todas-notas {
+    border-radius: 10px;    
+    display: grid;
+      grid-template-columns: 1fr 2fr 1fr 2fr 3fr; 
+    
+    max-height: 350px; /* o lo que necesites */
+    overflow-y: auto; /* scroll vertical si se desborda */
+}
+
+
+
+
+.nota {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    height: auto; /* se expande según contenido */
+    width: auto;
+    background-color: rgba(240, 245, 250, 1);
+    padding: 25px;
+    position: relative;
+}
+
+.nota ul {
+    list-style: none; /* quita los puntos */
+    padding: 0;
+    margin: 0;
+    font-family: roboto, sans-serif;
+}
+
+.nota ul li {
+    margin-bottom: 0.5em; /* separa cada elemento de la lista */
+    font-size: 1rem;
+    line-height: 1.6rem; /* interlineado para que no se vea pegado */
+    color: black; /* cambia al color que quieras */
+}
+
+.nota h2 {
+    color: black; /* color del título */
+    font-family: roboto, sans-serif;
+    font-size: 1.3rem;
+    margin: 0 0 20px 0;
+    font-weight: bold;
+}
+
+
+
+/* Seach Page */
+
+
+.search-container {
+    padding: 2em 2em 0 2em;
+    display: flex;
+    margin: 0;
+    /*background-color: rgba(68, 113, 255, 0.1);*/
+    /*box-shadow: 2px 2px 4px 3px rgba(110, 110, 110, 0.2);*/
+    height: auto;
+    box-sizing: border-box;
+
+
+}
+
+.one-only {
+    display: grid;
+    height: auto;
+    width: 100%;
+    border-radius: 10px;
+    background-color: rgba(240, 245, 250, 1);
+    padding: 25px 25px 25px 25px ;
+    
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 columnas */
+  gap: 1em; /* espacio entre columnas y filas */
+  width: 100%;
+  margin: auto;
+  font-family: roboto;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column; /* label arriba del input */
+}
+
+label {
+  margin-bottom: 0.3em; /* espacio entre label e input */
+  font-weight: bold; /* letras más marcadas */
+  color: #333; /* color del texto del label */
+}
+
+input {
+  padding: 0.6em; /* espacio interno */
+  border: 1px solid #ccc; /* color del borde */
+  border-radius: 5px; /* esquinas redondeadas */
+  font-size: 1em;
+  background-color: #f9f9f9; /* fondo del input */
+  color: #222; /* color del texto que escribe el usuario */
+}
+
+input::placeholder {
+  color: #999; /* color del texto sugerido */
+  font-style: italic; /* estilo del texto sugerido */
+}
+
+button {
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+  font-family: Roboto, sans-serif;
+  background-color: rgba(27, 114, 191, 1); /* azul claro */
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px 1px rgba(110, 110, 110, 0.5);
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s;
+  padding: 10px 60px;
+  border: none;
+  margin: 8px 0;
+  grid-column: span 2;
+}
+
+button:hover {
+  background-color: #3359cc;
+  transform: scale(1.03);
+}
+
+
+
+button:disabled {
+  background-color: rgba(27, 114, 191, 0.5); /* azul claro suave */
+  color: white;
+  cursor: not-allowed;
+
+  /* MISMAS PROPIEDADES QUE RECONNECT */
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px 1px rgba(110, 110, 110, 0.4);
+  opacity: 0.7;
+
+  /* IMPORTANTÍSIMO: mata el estilo default del browser */
+  appearance: none;
+  -webkit-appearance: none;
+
+  transform: none;
+}
+
+/* REsults container */
+
+.results-container {
+    display: none;
+    padding: 2em;
+    
+    /*background-color: rgba(68, 113, 255, 0.1);*/
+    /*box-shadow: 2px 2px 4px 3px rgba(110, 110, 110, 0.2);*/
+    height: auto;
+    box-sizing: border-box;
+        opacity: 0;         /* transparente al inicio */
+    transition: opacity 0.3s ease; /* animación suave */
+    align-items: center; /* centra verticalmente los textos y botón */
+    gap: 2em; /* espacio entre columnas */
+
+
+}
+
+.file-row{
+   
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 2fr 1fr;   
+    margin: 0;
+        height: auto;
+    box-sizing: border-box;
+
+    align-items: center; /* centra verticalmente los textos y botón */
+    gap: 1em; /* espacio entre columnas */
+
+   
+}
+
+.return-result {
+    font-family: roboto;
+}
+
+.return-result button#new {
+    font-size: 10px;
+}
+
+
+
+
+
+/*payment thing page starts */
+/* pop uos */
+.payment-container {
+    font-family: 'Roboto', sans-serif;
+    max-width: 1000px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    color: #333;
+}
+
+.payment-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgba(25, 107, 196, 1.00);
+}
+
+.payment-container .form-group {
+    margin-bottom: 15px;
+}
+
+.payment-container .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: rgba(25, 107, 196, 1.00);
+}
+
+.payment-container .form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #1a5cff;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.payment-container button#pay {
+    width: 100%;
+    padding: 12px;
+    background-color: #1a5cff;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.payment-container button#pay:hover {
+    background-color: #0060ff;
+}
+
+/* Pop-ups */
+.popup {
+    display: block;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(240, 245, 250, 1); /* azul principal */
+    color: rgba(25, 107, 196, 1.00);
+    font-weight: 900;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    z-index: 2000; /* por encima de todo */
+    text-align: center;
+    width: 300px;
+    max-width: 90%;
+}
+
+.popup p {
+    margin: 0 0 20px 0;
+    font-family: roboto;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.popup-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.popup-buttons button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#confirm-yes {
+    background-color: rgba(25, 107, 196, 1.00);
+    color: white;
+}
+
+#confirm-yes:hover {
+    background-color: rgba(25, 75, 196, 1.00);
+}
+
+#confirm-no {
+    background-color: white;
+    color: #1a5cff;
+}
+
+#confirm-no:hover {
+    background-color: #f0f4ff;
+}
+
+/*---------------------------------------------------------------------------*
+
+/* ===== Modal de Memo ===== */
+.memo-modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 360px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  padding: 20px;
+  z-index: 1000;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.memo-modal.show {
+  display: block;
+}
+
+.memo-modal h3 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.memo-modal textarea {
+  width: 100%;
+  height: 100px;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Open Sans', sans-serif;
+  resize: none;
+}
+
+.memo-modal select {
+  width: 100%;
+  margin-top: 10px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.modal-buttons button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.save-btn {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.save-btn:hover {
+  background-color: #0056b3;
+}
+
+.cancel-btn {
+  background-color: #ccc;
+  color: #333;
+}
+
+.cancel-btn:hover {
+  background-color: #999;
+}
+
+/* ===== Popup Memo Guardado ===== */
+.memo-popup {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 2000;
+}
+
+.memo-popup.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ===== Botón Flotante ===== */
+.floating-memo {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #007bff;
+  color: #fff;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+  transition: background-color 0.2s ease;
+}
+
+.floating-memo:hover {
+  background-color: #0056b3;
+}
+
+.floating-memo i {
+  font-size: 20px;
+}
+
+/* ===== Select múltiple para mejor visibilidad ===== */
+.memo-modal select[multiple] {
+  height: 100px;
+}
+
+.pw {
+    display: flex;
+    flex-direction: row;
+    
+}

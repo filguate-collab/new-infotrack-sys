@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Info</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/billing.css">
+</head>
+
+<body>
+    <div class="billing-container">
+        <h2>Billing Summary</h2>
+
+        <div class="billing-info">
+            <div class="balance-group">
+                <label>Past Due:</label>
+                <span id="past-due">$0.00</span>
+            </div>
+            <div class="balance-group">
+                <label>Total Balance:</label>
+                <span id="total-due">$0.00</span>
+            </div>
+            <div class="balance-group">
+                <label>Next Payment Due:</label>
+                <span id="next-payment">09/30/2025</span>
+            </div>
+        </div>
+
+        <div class="payment-history">
+            <h3>Billing History</h3>
+            <ul id="history-header">
+                <li class="header">
+                    <span class="date">Date</span>
+                    <span class="type">Type</span>
+                    <span class="description">Description</span>
+                    <span class="amount">Debit / Credit</span>
+                    <span class="balance">Balance</span>
+                </li>
+            </ul>
+            <ul id="history-list">
+
+            </ul>
+
+        </div>
+
+        <div class="billing-buttons">
+
+
+            <button id="close-page" class="button-link">Close / Back</button>
+
+        </div>
+    </div>
+
+    <script src="js/billing.js" type="module">    </script>
+
+
+
+
+
+
+
+</body>
+
+</html>

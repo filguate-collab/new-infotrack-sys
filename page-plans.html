@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNP Secure Plan</title>
+    <link rel="stylesheet" href="/css/plans.css">
+</head>
+
+<body>
+    <div class="plan-container" id="plan-container">
+        <h2 id="current-plan"></h2>
+
+        <!-- Plan Features -->
+        <div class="plan-features">
+            <h3>Features / Advantages</h3>
+            <ul>
+                <li>Unlimited Calls (local and nationwide)</li>
+                <li>Unlimited Text Messages</li>
+                <li>50GB High-Speed Data</li>
+                <li>Free roaming in select countries</li>
+                <li>Priority customer support</li>
+                <li>Family add-ons available</li>
+            </ul>
+        </div>
+
+        <!-- Insurance Options -->
+        <div class="insurance-options">
+            <h3>Insurance Options</h3>
+            <ul>
+                <li>Screen Protection – $2.99/month
+                    <a href="#" class="add-insurance" data-insurance="Screen Protection">Add Insurance</a>
+                </li>
+                <li>Device Replacement – $4.99/month
+                    <a href="#" class="add-insurance" data-insurance="Device Replacement">Add Insurance</a>
+                </li>
+                <li>Priority Support – $1.99/month
+                    <a href="#" class="add-insurance" data-insurance="Priority Support">Add Insurance</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Select a New Plan -->
+        <div class="change-plan-section">
+            <div class="change-plan-title">Select a New Plan</div>
+            <div class="change-plan-options">
+                <div class="plan-box" data-plan="Basic">
+                    <h4>Basic</h4>
+                    <p>Price: $29.99/month</p>
+                    <p>10GB Data, 300 min calls, 500 texts</p>
+                    <a href="#" class="select-plan">Select Plan</a>
+                </div>
+                <div class="plan-box" data-plan="Regular">
+                    <h4>Regular</h4>
+                    <p>Price: $49.99/month</p>
+                    <p>30GB Data, Unlimited calls, Unlimited texts</p>
+                    <a href="#" class="select-plan">Select Plan</a>
+                </div>
+                <div class="plan-box" data-plan="Plus">
+                    <h4>Plus</h4>
+                    <p>Price: $69.99/month</p>
+                    <p>50GB Data, Unlimited calls, Unlimited texts, Priority Support</p>
+                    <a href="#" class="select-plan">Select Plan</a>
+                </div>
+            </div>
+        </div>
+
+        <a href="#" id="close-page" class="button-link">Back</a>
+    </div>
+
+    <!-- Popup -->
+    <div id="popup" class="popup">
+
+    </div>
+
+    <script src="js/page-plans.js" type="module"></script>
+</body>
+
+</html>

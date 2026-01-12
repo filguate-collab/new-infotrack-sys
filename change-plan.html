@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Plan</title>
+    <link rel="stylesheet" href="/css/change-plan.css">
+    <style>
+        .fade-out {
+            animation: fadeOut 0.5s forwards;
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+        }
+
+        .popup {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #2b6cb0;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="change-plan-container" id="change-container">
+        <h2>Select a New Plan</h2>
+
+        <div class="plan-options">
+            <div class="plan-box">
+                <h3>Basic</h3>
+                <p>Price: $29.99/month</p>
+                <p>Contract: 12 months</p>
+                <p>Features: 10GB Data, 300 min calls, 500 texts</p>
+                <a href="#" class="select-plan" data-plan="Basic">Select Plan</a>
+            </div>
+            <div class="plan-box">
+                <h3>Regular</h3>
+                <p>Price: $49.99/month</p>
+                <p>Contract: 24 months</p>
+                <p>Features: 30GB Data, Unlimited calls, Unlimited texts</p>
+                <a href="#" class="select-plan" data-plan="Regular">Select Plan</a>
+            </div>
+            <div class="plan-box">
+                <h3>Plus</h3>
+                <p>Price: $69.99/month</p>
+                <p>Contract: 36 months</p>
+                <p>Features: 50GB Data, Unlimited calls, Unlimited texts, Priority Support</p>
+                <a href="#" class="select-plan" data-plan="Plus">Select Plan</a>
+            </div>
+        </div>
+
+        <a href="page-plans.html" class="button-link" id="back-plan">Back</a>
+    </div>
+
+    <!-- Popup -->
+    <!-- Popup para plan change -->
+    <div id="plan-popup" class="popup">
+        <p id="plan-msg"></p>
+    </div>
+
+    <style>
+        /* Reutilizando el estilo tipo toast del popup de insurance */
+        .popup {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #4caf50;
+            /* verde agradable */
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            font-family: sans-serif;
+            font-size: 14px;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            z-index: 1000;
+        }
+
+        /* Mostrar popup */
+        .popup.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+
+    <script>
+        // Función para mostrar popup
+        function showPlanPopup(message) {
+            const popup = document.getElementById('plan-popup');
+            const msg = document.getElementById('plan-msg');
+            msg.textContent = message;
+            popup.classList.add('show');
+            setTimeout(() => {
+                popup.classList.remove('show');
+            }, 1500);
+        }
+
+        // Selección de plan
+        document.querySelectorAll('.select-plan').forEach(link => {
+            link.addEventListener('click', e => {
+                e.preventDefault();
+                const plan = e.target.dataset.plan;
+                // Guardar plan en localStorage
+                localStorage.setItem('currentPlan', plan);
+                // Mostrar popup
+                showPlanPopup(`${plan} plan has been selected!`);
+                // Actualizar título u otro elemento si quieres
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Seach Screen</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Opcional para fuentes -->
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+    <div class="top">
+        <img src="/images/logo.png" alt="logo" class="logo">
+        <p class="program">Account Search</p>
+        <div class="top-menu">
+            <ul>
+                <li><a href="#">Billing</a></li>
+                <li><a href="#">Plan</a></li>
+                <li><a href="#">Installments</a></li>
+                <li><a href="#">Knowledge Base</a></li>
+                <li><a href="#">Close</a></li>
+            </ul>
+        </div>
+    </div>
+    <!--   -->
+    <main>
+        <div id="popup">
+            Please fill in at least one field.
+        </div>
+        <div class="block-container">
+            <div class="form-container">
+                <form id="myForm" action="#" method="post">
+                    <div class="group">
+                        <label for="first-name">First Name:</label>
+                        <input type="text" id="first-name" name="first-name" placeholder="Mathew" disabled>
+                    </div>
+                    <div class="group">
+                        <label for="last-name">Last Name:</label>
+                        <input type="text" id="last-name" name="last-name" placeholder="Johnson" disabled>
+
+                    </div>
+                    <div class="group">
+                        <label for="email">email:</label>
+                        <input type="email" id="email" name="email" placeholder="mat@mail.com" disabled>
+
+                    </div>
+                    <div class="group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="Phone" placeholder="256-633-2584">
+
+                    </div>
+                    <div class="group">
+                        <label for="address">Address:</label>
+                        <input type="text" id="address" name="address" placeholder="256 Main St" disabled>
+
+                    </div>
+                    <div class="group">
+                        <label for="city">City:</label>
+                        <input type="text" id="city" name="city" placeholder="Arlington" disabled>
+
+                    </div>
+                    <div class="group">
+                        <label for="state">State:</label>
+                        <input type="text" id="state" name="state" placeholder="TX" disabled>
+
+                    </div>
+                    <div class="group">
+                        <label for="zip">ZIP:</label>
+                        <input type="text" id="zip" name="zip" placeholder="77586" disabled>
+
+                    </div>
+                    <button type="submit" id="search-btn">Seach</button>
+                </form>
+            </div>
+        </div>
+        <div class="block-container">
+            <div class="form-container">
+                <div class="result-table">
+                    <table id="table">
+                        <thead>
+                            <tr>
+                                <th>Account</th>
+                                <th>Status</th>
+                                <th>Name</th>
+                                <th>Phone Number</th>
+                                <th>Address</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                        </tbody>
+                        <tbody>
+
+                        </tbody>
+                    </table>
+
+                </div>
+            </div>
+        </div>
+    </main>
+    <results-field></search>
+
+
+
+
+</body>
+
+<script src="/js/script.js" type="module"></script>
+
+
+</html>

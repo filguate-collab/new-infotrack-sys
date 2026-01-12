@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Base</title>
+    <link rel="stylesheet" href="/css/kb.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Knowledge Base</h2>
+
+        <div class="policies">
+            <h3>Verification Policies</h3>
+            <ul>
+                <li>Always verify customer <strong>name, address, email, and phone number</strong>.</li>
+                <li>Confirm identity before making any account changes.</li>
+            </ul>
+
+            <h3>Troubleshooting – Device / Calls</h3>
+            <ul>
+                <li><strong>Probing Questions:</strong>
+                    <ul>
+                        <li>Are you currently able to make or receive any calls?</li>
+                        <li>Have you recently changed your device or SIM card?</li>
+                        <li>Are you in an area with strong signal coverage?</li>
+                        <li>Have you recently restarted your device?</li>
+                        <li>Are there any error messages on your device?</li>
+                    </ul>
+                </li>
+                <li>Check if there are any <strong>open tickets</strong> for this customer.</li>
+                <li>If no tickets exist, follow these steps:
+                    <ul>
+                        <li>Check network settings</li>
+                        <li>Check device status</li>
+                        <li>Reboot device and try reconnecting</li>
+                    </ul>
+                </li>
+                <li>If problem persists, <strong>open new ticket</strong>.</li>
+            </ul>
+
+            <h3>Insurance Options</h3>
+            <ul>
+                <li><strong>Screen Protection:</strong> Covers accidental screen damage</li>
+                <li><strong>Device Replacement:</strong> Quick replacement for lost/stolen devices</li>
+                <li><strong>Priority Support:</strong> Get assistance within 24 hours</li>
+            </ul>
+
+            <h3>Plans / Billing Concerns</h3>
+            <ul>
+                <li>If the customer complains that the <strong>bill is too high</strong>, check if there is a
+                    <strong>past due</strong> amount.
+                </li>
+                <li>Offer a <strong>plan change</strong> if applicable.</li>
+            </ul>
+
+            <h3>Suspended Accounts</h3>
+            <ul>
+                <li>For suspended accounts, <strong>take the payment</strong> and then <strong>press reconnect</strong>.
+                </li>
+            </ul>
+        </div>
+
+        <a href="#" id="close-page" class="button-link">Back</a>
+    </div>
+
+    <script>
+        // Al hacer clic en Back, se intenta cerrar la ventana
+        document.getElementById('close-page').addEventListener('click', function (e) {
+            e.preventDefault(); // evita navegación
+
+            // Intentar cerrar la ventana
+            if (window.close) {
+                window.close();
+            } else {
+                // Alternativa si window.close no funciona
+                window.location.href = "about:blank"; // simula cerrar la página
+            }
+        });
+    </script>
+</body>
+
+</html>

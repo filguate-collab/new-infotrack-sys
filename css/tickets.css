@@ -1,0 +1,135 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f7f9fc;
+  margin: 0;
+  padding: 0;
+}
+
+#ticket-container {
+  max-width: 800px;
+  margin: 50px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  color: #333;
+}
+
+#ticket-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1a5cff;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #1a5cff;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #1a5cff;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.toggle label {
+  margin-right: 15px;
+  font-weight: normal;
+  color: #333;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+#submit-btn {
+  flex: 1;
+  padding: 12px;
+  background-color: #1a5cff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#submit-btn:hover {
+  background-color: #0060ff;
+}
+
+#cancel-btn {
+  flex: 1;
+  padding: 12px;
+  background-color: white;
+  color: #1a5cff;
+  font-weight: bold;
+  border: 1px solid #1a5cff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#cancel-btn:hover {
+  background-color: #f0f4ff;
+}
+
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(240, 245, 250, 1);
+  color: #1a5cff;
+  font-weight: 900;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+  z-index: 2000;
+  text-align: center;
+  width: 300px;
+  max-width: 90%;
+}
+
+/* =========================
+   POPUP (COMPATIBLE CON TU JS)
+========================= */
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.95);
+  background-color: rgba(240, 245, 250, 1);
+  color: #1a5cff;
+  font-weight: 900;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+  z-index: 2000;
+  text-align: center;
+  width: 300px;
+  max-width: 90%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* CLASE QUE USA TU JS */
+.popup.show-initial {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, -50%) scale(1);
+}

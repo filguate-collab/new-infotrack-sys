@@ -1,0 +1,183 @@
+/* billing.css */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f4ff;
+    margin: 0;
+    padding: 0;
+}
+
+.billing-container {
+    max-width: 650px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.billing-container h2 {
+    text-align: center;
+    color: #1a5cff;
+    margin-bottom: 25px;
+}
+
+.billing-info {
+    margin-bottom: 30px;
+}
+
+.balance-group {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #1a5cff;
+}
+
+.payment-history h3 {
+    color: #196bc4;
+    margin-bottom: 10px;
+}
+
+.payment-history ul {
+    list-style: none;
+    padding: 0;
+}
+
+.payment-history li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e6f8;
+    font-size: 14px;
+}
+
+.payment-history li span.date {
+    width: 90px;
+}
+
+.payment-history li span.description {
+    flex-grow: 1;
+    margin-left: 10px;
+}
+
+.payment-history li span.amount {
+    width: 80px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.billing-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.billing-buttons button {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#make-payment {
+    background-color: #1a5cff;
+    color: white;
+}
+
+#make-payment:hover {
+    background-color: #0060ff;
+}
+
+#close-page {
+    background-color: #e0e6f8;
+    color: #1a5cff;
+}
+
+#close-page:hover {
+    background-color: #c8d5f5;
+}
+
+#history-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+}
+
+#history-list li {
+    display: flex;
+    justify-content: flex-start;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e6f8;
+    align-items: center;
+}
+
+/* Títulos de columnas */
+#history-list li.header {
+    font-weight: bold;
+    color: #196bc4;
+    border-bottom: 2px solid #1a5cff;
+}
+
+/* Cada columna */
+#history-list li span.date {
+    width: 90px;
+    text-align: left;
+}
+
+#history-list li span.description {
+    flex-grow: 1;
+    margin-left: 10px;
+}
+
+#history-list li span.amount {
+    width: 100px;
+    text-align: right;
+    font-weight: bold;
+}
+
+#history-list li span.balance {
+    width: 100px;
+    text-align: right;
+    color: #1a5cff;
+}
+
+/* Débito y crédito */
+.amount.debit {
+    color: red;
+}
+
+.amount.credit {
+    color: green;
+}
+#make-payment, #close-page {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#make-payment {
+    background-color: #1a5cff;
+    color: white;
+}
+
+#make-payment:hover {
+    background-color: #0060ff;
+}
+
+#close-page {
+    background-color: #e0e6f8;
+    color: #1a5cff;
+}
+
+#close-page:hover {
+    background-color: #c8d5f5;
+}
+
